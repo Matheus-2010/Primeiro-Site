@@ -1,0 +1,58 @@
+@charset "UTF-8"; 
+
+:root {
+    --margem-n: 20px 0px;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+header {
+    text-align: center;
+    padding: 10px;
+    margin: 0px auto 20px auto;
+}
+
+header a {
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 10px;
+}
+
+#inicio {
+    margin: var(--margem-n);
+}
+
+#sobre {
+    margin: var(--margem-n);
+}
+
+#habilidades {
+    margin: var(--margem-n);
+}
+
+#projetos {
+    margin: var(--margem-n);
+}
+
+#objetivos {
+    margin: var(--margem-n);
+}
+
+footer {
+    text-align: center;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}   
+
+#contato {
+    display: inline;
+}
