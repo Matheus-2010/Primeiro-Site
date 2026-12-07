@@ -2,6 +2,9 @@
 
 :root {
     --margem-n: 20px 0px;
+    --cor1: rgb(17, 17, 177);
+    --cor2: rgb(255, 255, 255);
+    --cor3: rgb(55, 255, 0);
 }
 
 * {
@@ -9,20 +12,43 @@
     margin: 0px;
 }
 
+body {
+    background-color: var(--cor1);
+    color: var(--cor2);
+}
+
 header {
     text-align: center;
     padding: 10px;
-    margin: 0px auto 20px auto;
+    margin: 0px 10px 50px 10px;
+}
+
+header h1 {
+    padding: 10px 10px 30px 10px;
 }
 
 header a {
     text-decoration: none;
     padding: 10px 20px;
     margin: 10px;
+    color: var(--cor3);
+    background-color: rgb(0, 0, 94);
+    border-radius: 10px;
+    border: 1px solid var(--cor2);
 }
 
 #inicio {
     margin: var(--margem-n);
+}
+#inicio h2 {
+    text-align: center;
+    padding: 5px 0px 30px 0px;
+}
+#inicio p {
+    padding: 6px 15px 6px 15px;
+    border: 2px solid var(--cor2);
+    border-radius: 10px ;
+
 }
 
 #sobre {
@@ -47,12 +73,9 @@ footer {
 
 footer a {
     text-decoration: none;
+    color: var(--cor3);
 }
 
 footer a:hover {
     text-decoration: underline;
 }   
-
-#contato {
-    display: inline;
-}
