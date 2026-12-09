@@ -1,7 +1,6 @@
 @charset "UTF-8"; 
 
 :root {
-    --margem-n: 20px 0px;
     --cor1: rgb(17, 17, 177);
     --cor2: rgb(255, 255, 255);
     --cor3: rgb(55, 255, 0);
@@ -21,10 +20,10 @@ header {
     text-align: center;
     align-items: center;
     padding: 10px;
-    margin: 0px 10px 50px 10px;
+    margin: 0px 10px 0px 10px;
 }
 header h1 {
-    padding: 10px 10px 30px 10px;
+    padding: 10px 10px 20px 10px;
     display: inline;
 }
 
@@ -37,7 +36,10 @@ img {
     height: 40px
 }
 nav {
-    visibility: hidden;
+    display: none;
+    position: absolute;
+    right: 60px;
+    top: 10px;
     background-color: darkblue;
     height: auto;
     width: 100px;
@@ -49,48 +51,75 @@ nav a {
     padding: 10px;
     display: block;
     text-align: left;
+    text-decoration: none;
 }
 .mostrar {
-    visibility: visible;
+    display: block;
 }
-
 
 #inicio {
-    margin: var(--margem-n);
+    display: block;
+    left: auto;
+    right: auto;
 }
 #inicio p {
-    padding: 6px 15px 6px 15px;
-    border: 2px solid var(--cor2);
-    border-radius: 10px ;
-
+    padding: 10px 20px;
+    text-align: center;
 }
 
 #sobre {
-    margin: var(--margem-n);
+    display: inline-block;
+    position: absolute;
+    left: 0px;
+    background-color: darkblue;
+    border: 1px solid var(--cor2);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 50px 10px;
+    width: 250px;
+    height: 500px;
 }
 #sobre h2 {
     text-align: center;
-    padding: 3px 0px 25px 0px;
-}
-#sobre p {
-    padding: 5px 10px;
-    line-height: 1.6em;
+    color: var(--cor3);
+    padding: 7px 10px 15px 10px;
 }
 
+
 #habilidades {
-    margin: var(--margem-n);
+    display: inline-block;
+    position: absolute;
+    right: 300px;
+    left: auto;
+    background-color: darkblue;
+    border: 1px solid var(--cor2);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 50px 10px;
+    width: 250px;
+    height: 500px;
 }
 
 #projetos {
-    margin: var(--margem-n);
-}
-
-#objetivos {
-    margin: var(--margem-n);
+    display: inline-block;
+    position: absolute;
+    right: 0px;
+    background-color: darkblue;
+    border: 1px solid var(--cor2);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 50px 10px;
+    width: 250px;
+    height: 500px;
 }
 
 footer {
+    position: absolute;
+    bottom: 0px;
+    left: 100px;
+    right: 100px;
     text-align: center;
+    align-items: end;
 }
 
 footer a {
