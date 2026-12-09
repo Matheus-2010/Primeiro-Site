@@ -28,32 +28,32 @@ header h1 {
     display: inline;
 }
 
-button {
+img {
     position: absolute;
     right: 10px;
     top: 10px;
     cursor: pointer;
-}
-button img {
     width: 40px;
     height: 40px
 }
-
 nav {
     visibility: hidden;
-}
-.mostar {
-    visibility: visible;
+    background-color: darkblue;
+    height: auto;
+    width: 100px;
+    border: 1px solid;
+    border-radius: 7px;
 }
 nav a {
-    text-decoration: none;
-    padding: 10px 20px;
-    margin: 10px;
     color: var(--cor3);
-    background-color: rgb(0, 0, 94);
-    border-radius: 10px;
-    border: 1px solid var(--cor2);
+    padding: 10px;
+    display: block;
+    text-align: left;
 }
+.mostrar {
+    visibility: visible;
+}
+
 
 #inicio {
     margin: var(--margem-n);
